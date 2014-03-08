@@ -35,7 +35,7 @@ Examples: https://home.trsst.com/8crfxaHcBWTHuhA8cXfwPc3vfJ3SbsRpJ and https://h
 
 All of your messages get published: the public messages are viewable by anyone, but your private messages are encrypted so only the intended recipient can decrypt them.
 
-Note: for your intended recipient to see your encrypted message, they need to be already subscribing to your feed or they need to know to visit your page directly.
+Note: for your intended recipient to see your encrypted message, they need to be already subscribing to your feed or they need to know to visit your page directly.  (Obviously.)
 
 
 
