@@ -72,18 +72,3 @@ When you create an entry, you create a ECDSA signature using your account privat
 
 When you post an encrypted entry, you generate an new AES256 key and use it to encrypt the entry, and then encrypt the key using ECIES with the intended recipient's public key.  Both the encrypted key and encrypted content are embedded following the XML-ENC standard as the content element of a new entry which is posted to your feed.  Any attached binary enclosure is also encrypted with the same AES key and stored separately, named with the RIPEMD160 hash of the encrypted binary.
 
-
-How do you pronounce "trsst"?
------------------------------
-
-Like a rorschach test, every person seems to read into the word what they bring to it.
-
-Some read it as "trust": they might see trsst primarily as a platform that allows you to authenticate and trust the integrity of content in a way that does not require you to trust a corporation or government.  
-
-Some read it as "tryst": they might see trsst primarily as a way to create securely anonymous accounts with encrypted exchange of secret messages between consenting individuals.  
-
-Some read it as "terrorist": they might see anyone that wants to create securely anonymous accounts to exchange encrypted messages as a potential terrorist.  Or a freedom fighter.  
-
-We're in this somewhat smaller category of folk that tried to make an all-too-clever play on RSS and the word "tweet".
-
-Which are you?
