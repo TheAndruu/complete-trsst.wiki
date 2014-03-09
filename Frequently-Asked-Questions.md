@@ -52,13 +52,13 @@ But for most people, they're just going to want to have their choice of cool app
 Can I trust trsst?
 ------------------
 
-First and foremost, the code for the entire stack of components used in the client app is free and open source.  Anyone can audit the code, and anyone can build their own app with a single command ("mvn clean install") from https://github.com/TrsstProject/trsst.  Each maven dependency is compared against known-good 
+First and foremost, the code for the entire stack of components used in the client app is free and open source.  Anyone can audit the code, and anyone can build their own app with a single command ("mvn clean install") from https://github.com/TrsstProject/trsst.  Each maven dependency is compared against known-good snapshots as part of the build process to protect against dependency attack.
 
 (In terms of license, all components are available under the Apache license except the Java runtime which is available under the GPL with linking exception).  
 
 The entire stack runs standalone with no external dependencies aside from your operating system.  By default: we don't use your local Java runtime because we embed our own, and we don't use your local web browser because we embed our own.    As a result, you can stick the client app on a usb drive and run on almost any Mac, Windows, or Linux computers.
 
-So: if your client app binaries are signed by someone you trust, or if you build them yourself, you can feel reasonably safe against anyone tampering with your client software.
+So: if your client app binaries are signed by someone you trust, or if you build them yourself, you can feel reasonably safe against anyone tampering with your client software, and you can run it just about anywhere.
 
 
 How is cryptography used?
