@@ -72,3 +72,10 @@ When you create an entry, you create a ECDSA signature using your account privat
 
 When you post an encrypted entry, you generate an new AES256 key and use it to encrypt the entry, and then encrypt the key using ECIES with the intended recipient's public key.  Both the encrypted key and encrypted content are embedded following the XML-ENC standard as the content element of a new entry which is posted to your feed.  Any attached binary enclosure is also encrypted with the same AES key and stored separately, named with the RIPEMD160 hash of the encrypted binary.
 
+What if Trsst goes under? Can I host my feeds at any web host?
+--------------------------------------------------------------
+
+Yes, your feed belongs to you and you can serve it from anywhere using our software or any similarly modified atompub server.
+
+Moreover, there's really no risk of Trsst-the-protocol "going under" because it's just that: a protocol that anyone can use with a working code base that is already published.  If Trsst-the-service we host at trsst.com ever disappears, you will still have your feed, and anyone could easily step in with the software already published and fill that gap.
+
