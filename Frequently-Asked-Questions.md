@@ -70,7 +70,7 @@ Your account id is the base-58 encoding of the SHA-256 hash of the SHA-256 hash 
 
 When you create an entry, you create a ECDSA signature using your account private key, and embed it in your entry following the XML-SIG standard.  Your "profile info" is stored in your feed header and signed with ECDSA whenever you make a change.  
 
-When you post an encrypted entry, you generate an new AES256 key and use it to encrypt the entry, and then encrypt the key using ECIES with the intended recipient's public key.  Both the encrypted key and encrypted content are embedded following the XML-ENC standard as the content element of a new entry which is posted to your feed.  Any attached binary enclosure is also encrypted with the same AES key and stored separately, named with the RIPEMD160 hash of the encrypted binary.
+When you post an encrypted entry, you generate an new AES256 key and use it to encrypt the entry, and then encrypt the key using ECDH and the intended recipient's public key.  Both the encrypted key and encrypted content are embedded following the XML-ENC standard as the content element of a new entry which is posted to your feed.  Any attached binary enclosure is also encrypted with the same AES key and stored separately, named with the RIPEMD160 hash of the encrypted binary.
 
 What if Trsst goes under? Can I host my feeds at any web host?
 --------------------------------------------------------------
