@@ -13,9 +13,11 @@ Task list
 	DONE -- write tests
 	DONE -- update module with 'get/setIsSigned"
 	DONE -- refactor module to be trsst-relevant
-        -- switch to using EC keys
+	DONE -- need oracle jdk
+	DONE -- switch to using EC keys
 	-- have private key be read in from file system
+	-- serialize public key to x509 and have it sent to REST api?
+	-- likewise for rest url to do encryped posts -- incl pub key and encrypted content as params?
 	-- consume a rome feed with their api
-	-- upgrade private key - follow trsst
 	-- move 'rome' packages to their own project / jar
 	-- database work
