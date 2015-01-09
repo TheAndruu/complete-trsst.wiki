@@ -15,9 +15,15 @@ Task list
 	DONE -- refactor module to be trsst-relevant
 	DONE -- need oracle jdk
 	DONE -- switch to using EC keys
+	DONE -- web service to take signed xml as input, that can be verified on server
+	-- update in memory operations to store entry xml
+	-- construct feed showing signed entries and return on url fetching
+	-- bitcoin hash for feed ids, create functionality
+	-- sign feed element? what does trsst recommend doing with feed elements?  storing public key value as special markup?
 	-- have private key be read in from file system
-	-- serialize public key to x509 and have it sent to REST api?
+	-- encrypt posts
 	-- likewise for rest url to do encryped posts -- incl pub key and encrypted content as params?
-	-- consume a rome feed with their api
-	-- move 'rome' packages to their own project / jar
+	-- consume atom feeds with rome api
+	-- move 'rome' packages to their own project / jar?
 	-- database work
+	-- encryption, mentions, tags
