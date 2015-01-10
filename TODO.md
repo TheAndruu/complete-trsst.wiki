@@ -21,6 +21,7 @@ Task list
 	-- bitcoin hash for feed ids, create functionality
 	-- add creation of feeds
 	-- sign feed element? what does trsst recommend doing with feed elements?  storing public key value as special markup?
+	-- only allow entry to be posted to feed if public key matches feed's public key
 	-- have private key be read in from file system
 	-- encrypt posts
 	-- likewise for rest url to do encryped posts -- incl pub key and encrypted content as params?
