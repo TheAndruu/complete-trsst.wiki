@@ -16,9 +16,10 @@ Task list
 	DONE -- need oracle jdk
 	DONE -- switch to using EC keys
 	DONE -- web service to take signed xml as input, that can be verified on server
-	-- update in memory operations to store entry xml
-	-- construct feed showing signed entries and return on url fetching
+	DONE -- update in memory operations to store entry xml
+	DONE -- construct feed showing signed entries and return on url fetching
 	-- bitcoin hash for feed ids, create functionality
+	-- add creation of feeds
 	-- sign feed element? what does trsst recommend doing with feed elements?  storing public key value as special markup?
 	-- have private key be read in from file system
 	-- encrypt posts
