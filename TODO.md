@@ -18,13 +18,17 @@ Task list
 	DONE -- web service to take signed xml as input, that can be verified on server
 	DONE -- update in memory operations to store entry xml
 	DONE -- construct feed showing signed entries and return on url fetching
-	-- bitcoin hash for feed ids, create functionality
+	DONE -- class to create Feed element (using rome?)
+	-- verify that feed signature validates in a unit test
+	-- verify feed signature doesn't include Entry content!
+	-- junit test to post feed element to URL
+	-- class to create entry element (rome?)
+	-- junit test to post entry element to url
+	-- update URL endpoint to require posting of Feed along with Entry together
+	-- that way feed signature / updated date will always be set by client, since server can't do it
 	-- add creation of feeds
-	-- sign feed element? what does trsst recommend doing with feed elements?  storing public key value as special markup?
-	-- only allow entry to be posted to feed if public key matches feed's public key
+	-- only allow entry to be posted to feed if public key matches feed's public key -- this will merely be validation since req together
 	-- have private key be read in from file system
-	-- encrypt posts
-	-- likewise for rest url to do encryped posts -- incl pub key and encrypted content as params?
 	-- consume atom feeds with rome api
 	-- move 'rome' packages to their own project / jar?
 	-- database work
