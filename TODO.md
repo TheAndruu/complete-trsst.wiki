@@ -19,9 +19,9 @@ Task list
 	DONE -- update in memory operations to store entry xml
 	DONE -- construct feed showing signed entries and return on url fetching
 	DONE -- class to create Feed element (using rome?)
-	-- verify that feed signature validates in a unit test
-	-- verify feed signature doesn't include Entry content!
-	-- junit test to post feed element to URL
+	DONE -- verify that feed signature validates in a unit test
+	DONE -- verify feed signature doesn't include Entry content!
+	DONE -- junit test to post feed element to URL
 	-- class to create entry element (rome?)
 	-- junit test to post entry element to url
 	-- update URL endpoint to require posting of Feed along with Entry together
