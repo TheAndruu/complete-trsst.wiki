@@ -24,11 +24,11 @@ Task list
 	DONE -- junit test to post feed element to URL
 	DONE -- class to create entry element (rome?)
 	DONE -- junit test to post entry element to url
+	DONE -- update URL endpoint to require posting of Feed along with Entry together
+	DONE -- that way feed signature / updated date will always be set by client, since server can't do it
+	DONE -- add creation of feeds
+	DONE -- only allow entry to be posted to feed if public key matches feed's public key
 	-- finish integration test
-	-- update URL endpoint to require posting of Feed along with Entry together
-	-- that way feed signature / updated date will always be set by client, since server can't do it
-	-- add creation of feeds
-	-- only allow entry to be posted to feed if public key matches feed's public key -- this will merely be validation since req together
 	-- have private key be read in from file system
 	-- consume atom feeds with rome api
 	-- move 'rome' packages to their own project / jar?
