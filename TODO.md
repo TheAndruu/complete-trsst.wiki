@@ -23,8 +23,7 @@ Task list
 	DONE -- verify feed signature doesn't include Entry content!
 	DONE -- junit test to post feed element to URL
 	DONE -- class to create entry element (rome?)
-	-- junit test to post entry element to url
-	-- update rest endpoints before finishing integration test
+	DONE -- junit test to post entry element to url
 	-- finish integration test
 	-- update URL endpoint to require posting of Feed along with Entry together
 	-- that way feed signature / updated date will always be set by client, since server can't do it
