@@ -30,6 +30,7 @@ Task list
 	DONE -- only allow entry to be posted to feed if public key matches feed's public key
 	DONE -- finish integration test
 	-- have private key be read in from file system
+	-- gui work?
 	-- consume atom feeds with rome api
 	-- move 'rome' packages to their own project / jar?
 	-- database work
