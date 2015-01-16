@@ -28,7 +28,7 @@ Task list
 	DONE -- that way feed signature / updated date will always be set by client, since server can't do it
 	DONE -- add creation of feeds
 	DONE -- only allow entry to be posted to feed if public key matches feed's public key
-	-- finish integration test
+	DONE -- finish integration test
 	-- have private key be read in from file system
 	-- consume atom feeds with rome api
 	-- move 'rome' packages to their own project / jar?
