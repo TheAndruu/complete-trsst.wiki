@@ -31,8 +31,9 @@ Task list
 	DONE -- finish integration test
 	-- database work?
 	-- gui work?
+	-- encryption work?
 	-- have private key be read in from file system
 	-- consume atom feeds with rome api
 	-- move 'rome' packages to their own project / jar?
-	-- database work
-	-- encryption, mentions, tags
+	-- mentions
+	-- tags
