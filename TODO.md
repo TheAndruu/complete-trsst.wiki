@@ -29,7 +29,8 @@ Task list
 	DONE -- add creation of feeds
 	DONE -- only allow entry to be posted to feed if public key matches feed's public key
 	DONE -- finish integration test
-	-- database work?
+	DONE -- where to put trsst db files? user home
+	-- todos in InMemoryStorageOps
 	-- gui work?
 	-- encryption work?
 	-- have private key be read in from file system
