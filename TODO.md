@@ -30,7 +30,8 @@ Task list
 	DONE -- only allow entry to be posted to feed if public key matches feed's public key
 	DONE -- finish integration test
 	DONE -- where to put trsst db files? user home
-	-- todos in InMemoryStorageOps
+	DONE -- use embedded orient db 
+	DONE -- lucene indexing and search endpoint
 	-- gui work?
 	-- encryption work?
 	-- have private key be read in from file system
