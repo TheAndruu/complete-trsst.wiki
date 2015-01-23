@@ -32,8 +32,10 @@ Task list
 	DONE -- where to put trsst db files? user home
 	DONE -- use embedded orient db 
 	DONE -- lucene indexing and search endpoint
+	DONE - add encryption utilities
+	-- add encryption to existing atom api
+	-- integration test for encryption
 	-- gui work?
-	-- encryption work?
 	-- have private key be read in from file system
 	-- consume atom feeds with rome api
 	-- move 'rome' packages to their own project / jar?
