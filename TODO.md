@@ -35,6 +35,7 @@ Task list
 	DONE - add encryption utilities
 	DONE -- add encryption to existing atom api
 	-- add public key element to feed (needed for signing)
+	-- add link to previous post
 	-- gui work?
 	-- have private key be read in from file system
 	-- consume atom feeds with rome api
