@@ -33,9 +33,8 @@ Task list
 	DONE -- use embedded orient db 
 	DONE -- lucene indexing and search endpoint
 	DONE - add encryption utilities
-	-- add encryption to existing atom api
+	DONE -- add encryption to existing atom api
 	-- add public key element to feed (needed for signing)
-	-- integration test for encryption
 	-- gui work?
 	-- have private key be read in from file system
 	-- consume atom feeds with rome api
