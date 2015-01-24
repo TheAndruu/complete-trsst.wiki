@@ -34,7 +34,7 @@ Task list
 	DONE -- lucene indexing and search endpoint
 	DONE - add encryption utilities
 	DONE -- add encryption to existing atom api
-	-- add public key element to feed (needed for signing)
+	DONE -- add public key element to feed (needed for sending private messages)
 	-- add link to previous post
 	-- gui work?
 	-- have private key be read in from file system
