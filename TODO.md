@@ -36,7 +36,6 @@ Task list
 	DONE -- add encryption to existing atom api
 	DONE -- add public key element to feed (needed for sending private messages)
 	DONE -- add encryption key
-	-- grab the encryption key when doing decryption (not signing)
 	-- add link to previous post
 	-- gui work?
 	-- have private key be read in from file system
