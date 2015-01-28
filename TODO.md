@@ -36,7 +36,7 @@ Task list
 	DONE -- add encryption to existing atom api
 	DONE -- add public key element to feed (needed for sending private messages)
 	DONE -- add encryption key
-	-- add link to previous post
+	DONE -- add predecessor node
 	-- gui work?
 	-- have private key be read in from file system
 	-- consume atom feeds with rome api
