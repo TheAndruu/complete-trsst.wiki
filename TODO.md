@@ -39,6 +39,7 @@ Task list
 	DONE -- add predecessor node
 	DONE -- added continuous integration to github project (travis-ci)
 	DONE -- convert Entry IDs to use Trsst convention of urn:entry:feed:time
+        -- beef up Trsst ROME module
 	-- lay out resizable panel to hold feeds with list of followed feeds on left and display on right
 	-- lay out text area to post and button to submit entry
 	-- add button at top to log in with private key
