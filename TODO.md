@@ -37,6 +37,7 @@ Task list
 	DONE -- add public key element to feed (needed for sending private messages)
 	DONE -- add encryption key
 	DONE -- add predecessor node
+	DONE -- added continuous integration to github project (travis-ci)
 	-- gui work?
 	-- have private key be read in from file system
 	-- consume atom feeds with rome api
